@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24T16:01:24+00:00",
+ "updated": "2026-12-01T16:01:34+00:00",
  "stores": [
   {
    "id": "10",
@@ -1180,7 +1180,7 @@
   {
    "id": "2817",
    "name": "Richmond",
-   "type": "Full Line",
+   "type": "Simply Food",
    "lat": 51.45996,
    "lng": -0.30572
   },
@@ -1701,6 +1701,13 @@
    "type": "MOTO (Simply Food)",
    "lat": 51.94744,
    "lng": -0.503733
+  },
+  {
+   "id": "7474",
+   "name": "Queens Hospital Romford",
+   "type": "WH Smith",
+   "lat": 51.568794,
+   "lng": 0.178766
   },
   {
    "id": "7498",
