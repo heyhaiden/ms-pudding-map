@@ -1125,6 +1125,15 @@
    ],
    "title": "Topped Turkey Feast Dip"
   },
+  "60708950": {
+   "bakery": null,
+   "dessert": false,
+   "first": "2026-12-15",
+   "lists": [
+    "New In"
+   ],
+   "title": "Mini Bites Selection"
+  },
   "60709724": {
    "bakery": null,
    "dessert": false,
@@ -1430,6 +1439,15 @@
     "As Seen On Social"
    ],
    "title": "Chicken Kyiv Hot Melting Dip"
+  },
+  "60763784": {
+   "bakery": false,
+   "dessert": true,
+   "first": "2026-12-15",
+   "lists": [
+    "New In"
+   ],
+   "title": "Collection Hand Finished Triple Chocolate Yule Log"
   },
   "60764692": {
    "bakery": null,
@@ -2097,6 +2115,24 @@
    ],
    "title": "Fruity and Chocolatey Festive Orange Crispy Bites"
   },
+  "61268246": {
+   "bakery": null,
+   "dessert": false,
+   "first": "2026-12-15",
+   "lists": [
+    "New In"
+   ],
+   "title": "Raspberry Snowy Snowball Bites"
+  },
+  "61268247": {
+   "bakery": false,
+   "dessert": true,
+   "first": "2026-12-15",
+   "lists": [
+    "New In"
+   ],
+   "title": "Raspberry Snowy Snowman Cakes"
+  },
   "61268350": {
    "bakery": null,
    "dessert": false,
@@ -2357,6 +2393,15 @@
     "New In"
    ],
    "title": "Collection Stollen Loaf"
+  },
+  "61270847": {
+   "bakery": false,
+   "dessert": true,
+   "first": "2026-12-15",
+   "lists": [
+    "New In"
+   ],
+   "title": "Get Your Skis On Colin the Caterpillar"
   },
   "61271456": {
    "bakery": null,
