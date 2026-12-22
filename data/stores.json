@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:01:40+00:00",
+ "updated": "2026-12-22T17:01:50+00:00",
  "stores": [
   {
    "id": "10",
@@ -518,13 +518,6 @@
    "type": "Simply Food",
    "lat": 51.59078,
    "lng": 0.47954
-  },
-  {
-   "id": "1183",
-   "name": "Sutton Rail Simply Food",
-   "type": "SSP Rail (Simply)",
-   "lat": 51.358883,
-   "lng": -0.191037
   },
   {
    "id": "1185",
