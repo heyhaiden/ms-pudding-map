@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:01:50+00:00",
+ "updated": "2026-12-29T17:02:24+00:00",
  "stores": [
   {
    "id": "10",
@@ -637,13 +637,6 @@
    "type": "SSP Air (Simply)",
    "lat": 51.888161,
    "lng": 0.258354
-  },
-  {
-   "id": "1381",
-   "name": "Mayday Nhs Hospital",
-   "type": "Compass UK",
-   "lat": 51.390153,
-   "lng": -0.110419
   },
   {
    "id": "1410",
