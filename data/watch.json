@@ -4762,6 +4762,15 @@
    ],
    "title": "Organic 2 Irish Salmon Fillets"
   },
+  "61282291": {
+   "bakery": null,
+   "dessert": false,
+   "first": "2026-12-31",
+   "lists": [
+    "New In"
+   ],
+   "title": "Seeded Batard"
+  },
   "61282382": {
    "bakery": null,
    "dessert": false,
@@ -4950,6 +4959,15 @@
     "New In"
    ],
    "title": "Lemon Infused Olive Oil"
+  },
+  "61285732": {
+   "bakery": true,
+   "dessert": true,
+   "first": "2026-12-31",
+   "lists": [
+    "New In"
+   ],
+   "title": "Love Struck Sugar Cookie"
   },
   "61285747": {
    "bakery": true,
